@@ -6,7 +6,7 @@
 
 Name:           libcurand
 Epoch:          2
-Version:        10.4.4.49
+Version:        10.4.5.25
 Release:        1%{?dist}
 Summary:        NVIDIA CUDA Random Number Generation library (cuRAND)
 License:        CUDA Toolkit
@@ -96,6 +96,9 @@ sed -i \
 %{_libdir}/libcurand_static.a
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 2:10.4.5.25-1
+- Update to 10.4.5.25.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 2:10.4.4.49-1
 - Update to 10.4.4.49.
 
